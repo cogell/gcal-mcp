@@ -1,0 +1,38 @@
+{
+  "name": "@cogell/gcal-mcp",
+  "version": "0.0.1",
+  "description": "MCP server for Google Calendar integration",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-gcal": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "test": "cd tests && tsx test-client.ts",
+    "test:server": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.6.0",
+    "googleapis": "^144.0.0",
+    "zod": "^4.0.17"
+  },
+  "devDependencies": {
+    "@types/node": "20",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "google-calendar",
+    "calendar",
+    "oauth"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
